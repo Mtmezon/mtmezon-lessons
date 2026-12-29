@@ -674,7 +674,7 @@ const t=(s,X,Y,z,w=400,f='#1c2530',al='left',dir='ltr')=>{x.font=`${w} ${z}px ${
 x.fillStyle='#fff';x.fillRect(0,0,PW,PH);x.fillStyle=c1;x.beginPath();x.moveTo(0,0);x.lineTo(960,0);x.lineTo(918,184);x.lineTo(0,184);x.fill();x.fillStyle=c2;x.fillRect(0,184,PW,42);
 const lg=await logo;x.drawImage(lg,PW-56-196,16,196,196*lg.naturalHeight/lg.naturalWidth);
 t(key?'مفتاح الحل':'ورقة عمل',894,86,38,800,'#fff','right','rtl');t('رقم '+wid,890,132,24,600,'#fff','right','rtl');x.fillStyle=c2;x.fillRect(676,28,3,128);
-INFO.forEach((f,i)=>{let X=i%2?316:650,Y=50+(i>>1)*36;t(f[0]+':',X,Y,20,600,wcol?c2:'#f0bf5a','right','rtl');X-=x.measureText(f[0]+':').width+8;if(f[2]){t(f[2],X,Y,20,600,'#fff','right','rtl');X-=x.measureText(f[2]).width+7}t(f[1],X,Y,20,600,'#fff','right',/^[\u0600-\u06ff]/.test(f[1])?'rtl':'ltr')});
+INFO.forEach((f,i)=>{let X=i%2?316:650,Y=50+(i>>1)*36;t(f[0]+':',X,Y,20,600,wcol?c2:'#f0bf5a','right','rtl');X-=x.measureText(f[0]+':').width+8;if(f[2]){t(f[2],X,Y,20,600,'#fff','right','rtl');X-=x.measureText(f[2]).width+7}let z=20;x.font=`600 20px ${FF}`;const mw=X-(i%2?16:334),fw=x.measureText(f[1]).width;if(fw>mw)z=Math.floor(20*mw/fw);t(f[1],X,Y,z,600,'#fff','right',/^[\u0600-\u06ff]/.test(f[1])?'rtl':'ltr')});
 t(TOPIC,PW/2,214,23,800,'#1c2530','center');
 let y=264,n=0;
 if(!key){t('الاسم:',PW-70,272,26,600,c1,'right','rtl');ln(690,278,PW-150);t('الصف:',650,272,26,600,c1,'right','rtl');ln(400,278,575);t('التاريخ:',360,272,26,600,c1,'right','rtl');ln(70,278,265);const im=await svgImg(pic(SPIC[wid%SPIC.length]));if(im)x.drawImage(im,AR?70:PW-70-352,308,352,198);y=308}
