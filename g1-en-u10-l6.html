@@ -495,8 +495,7 @@ if(d.o)judge(i,d.o);else if(d.c){if(s.v.trim())judge(i,s.v)}else if(d.s){s.d=2;s
 $('reset').onclick=()=>{X.forEach((_,i)=>delete S[i]);save();X.forEach((_,i)=>draw(i));const sq=$('qs').closest('section');if(document.body.classList.contains('f')){pg=PG.indexOf(sq);foc(true,true)}else sq.scrollIntoView();$('qs').querySelector('button,input').focus({preventScroll:true})};
 // workbook
 const NOTE="";
-const WB=[["A. Complete with and, but, or or so.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">and</span> <span style=\"white-space:nowrap;margin-right:18px\">but</span> <span style=\"white-space:nowrap;margin-right:18px\">or</span> <span style=\"white-space:nowrap;margin-right:18px\">so</span></p>", [["You can stay, ____ you can go.", "or"], ["I was tired, ____ I went to bed.", "so"], ["He is old, ____ he runs every day.", "but"]]], ["B. Write the correct form of the verb.", "", [["If you ____ now, you'll catch the bus. (leave)", "leave"], ["If she studies, she ____ pass. (will)", "will", "'ll"], ["When you mix blue and yellow, you ____ green. (get)", "get"]]], ["C. Give advice. Compare with the sample.", "", [["I saw a snake in the garden.", "You must stay away and call an expert.", 0], ["I lost a small pencil.", "You don't need to worry.", 0]]],
-["D. Listen","<div class=\"note\"><button class=\"go\" id=\"vn\">-</button></div>",[["-","-",0]]]];
+const WB=[["A. Complete with and, but, or or so.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">and</span> <span style=\"white-space:nowrap;margin-right:18px\">but</span> <span style=\"white-space:nowrap;margin-right:18px\">or</span> <span style=\"white-space:nowrap;margin-right:18px\">so</span></p>", [["You can stay, ____ you can go.", "or"], ["I was tired, ____ I went to bed.", "so"], ["He is old, ____ he runs every day.", "but"]]], ["B. Write the correct form of the verb.", "", [["If you ____ now, you'll catch the bus. (leave)", "leave"], ["If she studies, she ____ pass. (will)", "will", "'ll"], ["When you mix blue and yellow, you ____ green. (get)", "get"]]], ["C. Give advice. Compare with the sample.", "", [["I saw a snake in the garden.", "You must stay away and call an expert.", 0], ["I lost a small pencil.", "You don't need to worry.", 0]]]];
 const I=WB.flatMap(g=>g[2]);let k=0;S.w=S.w||{};
 $('ws').innerHTML=WB.map((g,n)=>`<h3>${g[0]}</h3>${pic(["late", "cook", "rainy", "d_crater"][n])}${g[1]}`+g[2].map(q=>{const i=k++;return`<div class="w"><label for="w${i}">${q[0]}<input id="w${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button data-i="${i}" aria-expanded="false" aria-controls="n${i}">الإجابة</button><p class="ans" id="n${i}" hidden>${q[1]}</p></div>`}).join('')).join('');
 const nw=t=>norm(t.replace(/[’‘]/g,"'").replace(/[?!,]/g,''));
@@ -1017,7 +1016,6 @@ Workbook 2
 A. Complete with and, but, or or so
 B. Write the correct form of the verb
 C. Give advice. Compare with the sample
-D. Listen
 Exit Ticket
 Worksheet
 Test Tips

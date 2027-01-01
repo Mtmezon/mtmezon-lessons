@@ -495,8 +495,7 @@ if(d.o)judge(i,d.o);else if(d.c){if(s.v.trim())judge(i,s.v)}else if(d.s){s.d=2;s
 $('reset').onclick=()=>{X.forEach((_,i)=>delete S[i]);save();X.forEach((_,i)=>draw(i));const sq=$('qs').closest('section');if(document.body.classList.contains('f')){pg=PG.indexOf(sq);foc(true,true)}else sq.scrollIntoView();$('qs').querySelector('button,input').focus({preventScroll:true})};
 // workbook
 const NOTE="";
-const WB=[["A. Write the past perfect form.", "", [["When I came, she ____ out. (go)", "had gone", "'d gone"], ["He was sad because he ____ his phone. (lose)", "had lost", "'d lost"], ["I ____ never ____ a camel before. (see) Write two words: had + …", "had seen"]]], ["B. Write must, might or can't.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">must</span> <span style=\"white-space:nowrap;margin-right:18px\">might</span> <span style=\"white-space:nowrap;margin-right:18px\">can't</span></p>", [["That ____ be the teacher. He's on vacation.", "can't"], ["She has five cars! She ____ be rich.", "must"], ["I'm not sure. He ____ know the answer.", "might"]]], ["C. What had happened before? Compare with the sample.", "", [["I got home late. What had my family done?", "They had eaten dinner.", 0], ["The floor was wet.", "Someone had washed it.", 0]]],
-["D. Listen","<div class=\"note\"><button class=\"go\" id=\"vn\">-</button></div>",[["-","-",0]]]];
+const WB=[["A. Write the past perfect form.", "", [["When I came, she ____ out. (go)", "had gone", "'d gone"], ["He was sad because he ____ his phone. (lose)", "had lost", "'d lost"], ["I ____ never ____ a camel before. (see) Write two words: had + …", "had seen"]]], ["B. Write must, might or can't.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">must</span> <span style=\"white-space:nowrap;margin-right:18px\">might</span> <span style=\"white-space:nowrap;margin-right:18px\">can't</span></p>", [["That ____ be the teacher. He's on vacation.", "can't"], ["She has five cars! She ____ be rich.", "must"], ["I'm not sure. He ____ know the answer.", "might"]]], ["C. What had happened before? Compare with the sample.", "", [["I got home late. What had my family done?", "They had eaten dinner.", 0], ["The floor was wet.", "Someone had washed it.", 0]]]];
 const I=WB.flatMap(g=>g[2]);let k=0;S.w=S.w||{};
 $('ws').innerHTML=WB.map((g,n)=>`<h3>${g[0]}</h3>${pic(["dinner", "play", "v_ask", "late"][n])}${g[1]}`+g[2].map(q=>{const i=k++;return`<div class="w"><label for="w${i}">${q[0]}<input id="w${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button data-i="${i}" aria-expanded="false" aria-controls="n${i}">الإجابة</button><p class="ans" id="n${i}" hidden>${q[1]}</p></div>`}).join('')).join('');
 const nw=t=>norm(t.replace(/[’‘]/g,"'").replace(/[?!,]/g,''));
@@ -1018,7 +1017,6 @@ Workbook 3
 A. Write the past perfect form
 B. Write must, might or can't
 C. What had happened before? Compare with the sample
-D. Listen
 Exit Ticket
 Worksheet
 Test Tips

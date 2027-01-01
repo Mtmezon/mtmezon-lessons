@@ -495,8 +495,7 @@ if(d.o)judge(i,d.o);else if(d.c){if(s.v.trim())judge(i,s.v)}else if(d.s){s.d=2;s
 $('reset').onclick=()=>{X.forEach((_,i)=>delete S[i]);save();X.forEach((_,i)=>draw(i));const sq=$('qs').closest('section');if(document.body.classList.contains('f')){pg=PG.indexOf(sq);foc(true,true)}else sq.scrollIntoView();$('qs').querySelector('button,input').focus({preventScroll:true})};
 // workbook
 const NOTE="";
-const WB=[["A. Write the verb in the passive.", "", [["The ship ____ in 1912. (build)", "was built"], ["The robots ____ in Japan. (make)", "were made"], ["The prize ____ to a young girl. (give)", "was given"]]], ["B. Complete with a word from the box.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">pioneer</span> <span style=\"white-space:nowrap;margin-right:18px\">wireless</span> <span style=\"white-space:nowrap;margin-right:18px\">reliable</span> <span style=\"white-space:nowrap;margin-right:18px\">device</span></p>", [["My old car never stops. It is ____.", "reliable"], ["This mouse has no wire. It is ____.", "wireless"], ["He was the first in this field. He was a ____.", "pioneer"]]], ["C. Turn the notes into a sentence. Compare with the sample.", "", [["Kon-Tiki / 1947 / Thor Heyerdahl", "The Kon-Tiki was sailed by Thor Heyerdahl in 1947.", 0], ["first TV remote / 1950 / wire", "The first TV remote was made in 1950, and it had a wire.", 0]]],
-["D. Listen","<div class=\"note\"><button class=\"go\" id=\"vn\">-</button></div>",[["-","-",0]]]];
+const WB=[["A. Write the verb in the passive.", "", [["The ship ____ in 1912. (build)", "was built"], ["The robots ____ in Japan. (make)", "were made"], ["The prize ____ to a young girl. (give)", "was given"]]], ["B. Complete with a word from the box.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">pioneer</span> <span style=\"white-space:nowrap;margin-right:18px\">wireless</span> <span style=\"white-space:nowrap;margin-right:18px\">reliable</span> <span style=\"white-space:nowrap;margin-right:18px\">device</span></p>", [["My old car never stops. It is ____.", "reliable"], ["This mouse has no wire. It is ____.", "wireless"], ["He was the first in this field. He was a ____.", "pioneer"]]], ["C. Turn the notes into a sentence. Compare with the sample.", "", [["Kon-Tiki / 1947 / Thor Heyerdahl", "The Kon-Tiki was sailed by Thor Heyerdahl in 1947.", 0], ["first TV remote / 1950 / wire", "The first TV remote was made in 1950, and it had a wire.", 0]]]];
 const I=WB.flatMap(g=>g[2]);let k=0;S.w=S.w||{};
 $('ws').innerHTML=WB.map((g,n)=>`<h3>${g[0]}</h3>${pic(["c_tv", "w_isle", "d_remote", "d_boat"][n])}${g[1]}`+g[2].map(q=>{const i=k++;return`<div class="w"><label for="w${i}">${q[0]}<input id="w${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button data-i="${i}" aria-expanded="false" aria-controls="n${i}">الإجابة</button><p class="ans" id="n${i}" hidden>${q[1]}</p></div>`}).join('')).join('');
 const nw=t=>norm(t.replace(/[’‘]/g,"'").replace(/[?!,]/g,''));
@@ -1016,7 +1015,6 @@ Workbook
 A. Write the verb in the passive
 B. Complete with a word from the box
 C. Turn the notes into a sentence. Compare with the sample
-D. Listen
 Exit Ticket
 Worksheet
 Test Tips

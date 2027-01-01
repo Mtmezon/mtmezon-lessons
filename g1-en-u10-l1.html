@@ -495,8 +495,7 @@ if(d.o)judge(i,d.o);else if(d.c){if(s.v.trim())judge(i,s.v)}else if(d.s){s.d=2;s
 $('reset').onclick=()=>{X.forEach((_,i)=>delete S[i]);save();X.forEach((_,i)=>draw(i));const sq=$('qs').closest('section');if(document.body.classList.contains('f')){pg=PG.indexOf(sq);foc(true,true)}else sq.scrollIntoView();$('qs').querySelector('button,input').focus({preventScroll:true})};
 // workbook
 const NOTE="";
-const WB=[["A. Write must, might or can't.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">must</span> <span style=\"white-space:nowrap;margin-right:18px\">might</span> <span style=\"white-space:nowrap;margin-right:18px\">can't</span></p>", [["He won the race again! He ____ be very fast.", "must"], ["I'm not sure, but it ____ rain tomorrow.", "might"], ["She ____ be 60. She looks only 30!", "can't"]]], ["B. Complete with a word from the box.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">planet</span> <span style=\"white-space:nowrap;margin-right:18px\">tornado</span> <span style=\"white-space:nowrap;margin-right:18px\">debris</span> <span style=\"white-space:nowrap;margin-right:18px\">volcano</span></p>", [["After the storm, there was ____ everywhere.", "debris"], ["Mars is a ____.", "planet"], ["Smoke is coming out of the ____.", "volcano"]]], ["C. What happened? Compare with the sample.", "", [["Your friend didn't come to school.", "He might have been sick.", 0], ["The cake is gone.", "My brother must have eaten it.", 0]]],
-["D. Listen","<div class=\"note\"><button class=\"go\" id=\"vn\">-</button></div>",[["-","-",0]]]];
+const WB=[["A. Write must, might or can't.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">must</span> <span style=\"white-space:nowrap;margin-right:18px\">might</span> <span style=\"white-space:nowrap;margin-right:18px\">can't</span></p>", [["He won the race again! He ____ be very fast.", "must"], ["I'm not sure, but it ____ rain tomorrow.", "might"], ["She ____ be 60. She looks only 30!", "can't"]]], ["B. Complete with a word from the box.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">planet</span> <span style=\"white-space:nowrap;margin-right:18px\">tornado</span> <span style=\"white-space:nowrap;margin-right:18px\">debris</span> <span style=\"white-space:nowrap;margin-right:18px\">volcano</span></p>", [["After the storm, there was ____ everywhere.", "debris"], ["Mars is a ____.", "planet"], ["Smoke is coming out of the ____.", "volcano"]]], ["C. What happened? Compare with the sample.", "", [["Your friend didn't come to school.", "He might have been sick.", 0], ["The cake is gone.", "My brother must have eaten it.", 0]]]];
 const I=WB.flatMap(g=>g[2]);let k=0;S.w=S.w||{};
 $('ws').innerHTML=WB.map((g,n)=>`<h3>${g[0]}</h3>${pic(["rainy", "d_crater", "late", "d_truck"][n])}${g[1]}`+g[2].map(q=>{const i=k++;return`<div class="w"><label for="w${i}">${q[0]}<input id="w${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button data-i="${i}" aria-expanded="false" aria-controls="n${i}">الإجابة</button><p class="ans" id="n${i}" hidden>${q[1]}</p></div>`}).join('')).join('');
 const nw=t=>norm(t.replace(/[’‘]/g,"'").replace(/[?!,]/g,''));
@@ -1016,7 +1015,6 @@ Workbook
 A. Write must, might or can't
 B. Complete with a word from the box
 C. What happened? Compare with the sample
-D. Listen
 Exit Ticket
 Worksheet
 Test Tips

@@ -495,8 +495,7 @@ if(d.o)judge(i,d.o);else if(d.c){if(s.v.trim())judge(i,s.v)}else if(d.s){s.d=2;s
 $('reset').onclick=()=>{X.forEach((_,i)=>delete S[i]);save();X.forEach((_,i)=>draw(i));const sq=$('qs').closest('section');if(document.body.classList.contains('f')){pg=PG.indexOf(sq);foc(true,true)}else sq.scrollIntoView();$('qs').querySelector('button,input').focus({preventScroll:true})};
 // workbook
 const NOTE="";
-const WB=[["A. Complete with an expression from the box.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">Excuse me</span> <span style=\"white-space:nowrap;margin-right:18px\">Beats me</span> <span style=\"white-space:nowrap;margin-right:18px\">You never know</span> <span style=\"white-space:nowrap;margin-right:18px\">Gee</span></p>", [["____! That car is huge!", "Gee"], ["____. Where is the library?", "Excuse me"], ["Why did he leave? ____! Ask his brother.", "Beats me"]]], ["B. Write the sentence again. Start with I wonder.", "", [["Where is she?", "I wonder where she is"], ["What is it?", "I wonder what it is"], ["Who are they?", "I wonder who they are"]]], ["C. What would you say? Compare with the sample.", "", [["You see a crowd in the street.", "Excuse me. What's going on?", 0], ["You smell smoke at home.", "We'd better get out of here!", 0]]],
-["D. Listen","<div class=\"note\"><button class=\"go\" id=\"vn\">-</button></div>",[["-","-",0]]]];
+const WB=[["A. Complete with an expression from the box.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">Excuse me</span> <span style=\"white-space:nowrap;margin-right:18px\">Beats me</span> <span style=\"white-space:nowrap;margin-right:18px\">You never know</span> <span style=\"white-space:nowrap;margin-right:18px\">Gee</span></p>", [["____! That car is huge!", "Gee"], ["____. Where is the library?", "Excuse me"], ["Why did he leave? ____! Ask his brother.", "Beats me"]]], ["B. Write the sentence again. Start with I wonder.", "", [["Where is she?", "I wonder where she is"], ["What is it?", "I wonder what it is"], ["Who are they?", "I wonder who they are"]]], ["C. What would you say? Compare with the sample.", "", [["You see a crowd in the street.", "Excuse me. What's going on?", 0], ["You smell smoke at home.", "We'd better get out of here!", 0]]]];
 const I=WB.flatMap(g=>g[2]);let k=0;S.w=S.w||{};
 $('ws').innerHTML=WB.map((g,n)=>`<h3>${g[0]}</h3>${pic(["v_ask", "w_think", "d_sat", "v_call"][n])}${g[1]}`+g[2].map(q=>{const i=k++;return`<div class="w"><label for="w${i}">${q[0]}<input id="w${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button data-i="${i}" aria-expanded="false" aria-controls="n${i}">الإجابة</button><p class="ans" id="n${i}" hidden>${q[1]}</p></div>`}).join('')).join('');
 const nw=t=>norm(t.replace(/[’‘]/g,"'").replace(/[?!,]/g,''));
@@ -1017,7 +1016,6 @@ Workbook 2
 A. Complete with an expression from the box
 B. Write the sentence again. Start with I wonder
 C. What would you say? Compare with the sample
-D. Listen
 Exit Ticket
 Worksheet
 Test Tips

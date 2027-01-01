@@ -495,8 +495,7 @@ if(d.o)judge(i,d.o);else if(d.c){if(s.v.trim())judge(i,s.v)}else if(d.s){s.d=2;s
 $('reset').onclick=()=>{X.forEach((_,i)=>delete S[i]);save();X.forEach((_,i)=>draw(i));const sq=$('qs').closest('section');if(document.body.classList.contains('f')){pg=PG.indexOf(sq);foc(true,true)}else sq.scrollIntoView();$('qs').querySelector('button,input').focus({preventScroll:true})};
 // workbook
 const NOTE="";
-const WB=[["A. Match the word with its meaning. Write the word.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">dynamic</span> <span style=\"white-space:nowrap;margin-right:18px\">enterprise</span> <span style=\"white-space:nowrap;margin-right:18px\">sustainable</span> <span style=\"white-space:nowrap;margin-right:18px\">asset</span></p>", [["always changing and active", "dynamic"], ["a business organization", "enterprise"], ["something valuable", "asset"]]], ["B. Write the sentence with will be.", "", [["They will build new schools. New schools ____.", "will be built"], ["They will open a library. A library ____.", "will be opened"], ["They will update the system. The system ____.", "will be updated"]]], ["C. Answer about yourself. Compare with the sample.", "", [["What job will you have in ten years?", "I will be an engineer.", 0], ["What will schools be like?", "Students will use tablets and robots will help teachers.", 0]]],
-["D. Listen","<div class=\"note\"><button class=\"go\" id=\"vn\">-</button></div>",[["-","-",0]]]];
+const WB=[["A. Match the word with its meaning. Write the word.", "<p class=\"bank\"><span style=\"white-space:nowrap;margin-right:18px\">dynamic</span> <span style=\"white-space:nowrap;margin-right:18px\">enterprise</span> <span style=\"white-space:nowrap;margin-right:18px\">sustainable</span> <span style=\"white-space:nowrap;margin-right:18px\">asset</span></p>", [["always changing and active", "dynamic"], ["a business organization", "enterprise"], ["something valuable", "asset"]]], ["B. Write the sentence with will be.", "", [["They will build new schools. New schools ____.", "will be built"], ["They will open a library. A library ____.", "will be opened"], ["They will update the system. The system ____.", "will be updated"]]], ["C. Answer about yourself. Compare with the sample.", "", [["What job will you have in ten years?", "I will be an engineer.", 0], ["What will schools be like?", "Students will use tablets and robots will help teachers.", 0]]]];
 const I=WB.flatMap(g=>g[2]);let k=0;S.w=S.w||{};
 $('ws').innerHTML=WB.map((g,n)=>`<h3>${g[0]}</h3>${pic(["library", "v_trip", "d_biz", "trip"][n])}${g[1]}`+g[2].map(q=>{const i=k++;return`<div class="w"><label for="w${i}">${q[0]}<input id="w${i}" autocomplete="off" autocapitalize="off" spellcheck="false"></label><button data-i="${i}" aria-expanded="false" aria-controls="n${i}">الإجابة</button><p class="ans" id="n${i}" hidden>${q[1]}</p></div>`}).join('')).join('');
 const nw=t=>norm(t.replace(/[’‘]/g,"'").replace(/[?!,]/g,''));
@@ -1016,7 +1015,6 @@ Workbook
 A. Match the word with its meaning. Write the word
 B. Write the sentence with will be
 C. Answer about yourself. Compare with the sample
-D. Listen
 Exit Ticket
 Worksheet
 Test Tips
