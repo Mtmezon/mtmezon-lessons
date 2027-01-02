@@ -94,9 +94,12 @@ const LIB=[
   ch(6,'نظرية الكم',['النموذج الجسيمي للموجات', 'موجات المادة']),
   ch(7,'الذرة',['نموذج بور الذري', 'النموذج الكمي للذرة']),
   ch(8,'إلكترونيات الحالة الصلبة',['التوصيل الكهربائي في المواد الصلبة', 'الأدوات الإلكترونية']),
-  ch(9,'الفيزياء النووية',['النواة', 'الاضمحلال النووي والتفاعلات النووية', 'وحدات بناء المادة'])]}]}];
+  ch(9,'الفيزياء النووية',['النواة', 'الاضمحلال النووي والتفاعلات النووية', 'وحدات بناء المادة'])]},{id:'earth',t:'علوم الأرض والفضاء',s:'علوم الأرض والفضاء 1-2',pic:'earth',w:'الفصل',U:[
+  ch(1,'المجموعة الشمسية',['الكواكب الداخلية', 'الكواكب الخارجية والأجرام الأخرى في نظامنا الشمسي'])]}]}];
 // ready lessons: address, its file on the platform, its link inside Claude, and the key its progress is saved under
-const READY={'g2-bio-u10-l1':{file:'g2-bio-u10-l1.html',url:'g2-bio-u10-l1.html',key:'mtm-g2-bio-u10-l1',goals:4},
+const READY={'g3-earth-u1-l1':{file:'g3-earth-u1-l1.html',url:'g3-earth-u1-l1.html',key:'mtm-g3-earth-u1-l1',goals:4},
+'g3-earth-u1-l2':{file:'g3-earth-u1-l2.html',url:'g3-earth-u1-l2.html',key:'mtm-g3-earth-u1-l2',goals:4},
+'g2-bio-u10-l1':{file:'g2-bio-u10-l1.html',url:'g2-bio-u10-l1.html',key:'mtm-g2-bio-u10-l1',goals:4},
 'g2-bio-u10-l2':{file:'g2-bio-u10-l2.html',url:'g2-bio-u10-l2.html',key:'mtm-g2-bio-u10-l2',goals:4},
 'g2-bio-u10-l3':{file:'g2-bio-u10-l3.html',url:'g2-bio-u10-l3.html',key:'mtm-g2-bio-u10-l3',goals:4},
 'g2-bio-u10-l4':{file:'g2-bio-u10-l4.html',url:'g2-bio-u10-l4.html',key:'mtm-g2-bio-u10-l4',goals:4},
@@ -408,6 +411,7 @@ math:`<path d="M34 150L34 40L150 150Z" fill="#ffd257"/><path d="M56 128V92L94 12
 phys:rc(60,26,200,10,'#8a5a34',4)+pt('M160 36L100 120','#394263',3)+ci(100,120,17,'#e4572e')+pt('M160 36L160 132','#c5cae6',2)+ci(160,132,9,'#dfe6fb')+pt('M160 36L220 120','#c5cae6',2)+ci(220,120,9,'#dfe6fb')+pt('M84 146Q160 172 236 146M224 142l13 4-9 11','#3b82c4',4),
 chem:`<path d="M92 34H128V78L164 146Q168 156 156 156H64Q52 156 56 146L92 78Z" fill="#fff"/><path d="M76 108H144L164 146Q168 156 156 156H64Q52 156 56 146Z" fill="#93e0c8"/>`+rc(86,26,48,10,'#c5cae6',4)+an('bob',ci(104,128,6,'#fff')+ci(122,138,5,'#fff'))+pt('M226 66L256 104M286 66L256 104','#394263',5)+ci(222,60,17,'#dfe6fb')+ci(290,60,17,'#dfe6fb')+ci(256,112,24,'#e4572e')+tx(222,66,'H',17)+tx(290,66,'H',17)+tx(256,119,'O',20),
 bio:`<path d="M60 150Q40 60 150 36Q160 130 60 150Z" fill="#6cc08b"/>`+pt('M60 150Q96 100 138 50M84 120l-6-30M84 120l34-2M106 90l-4-26M106 90l28-2','#3d8b4b',3)+`<ellipse cx="236" cy="98" rx="60" ry="46" fill="#ffe1d6"/>`+ci(246,98,18,'#c8553d')+ci(210,82,6,'#3b82c4')+ci(212,114,6,'#3b82c4'),
+earth:`<circle cx="150" cy="92" r="62" fill="#8fc7ee"/><path d="M106 66Q136 40 166 58Q160 84 138 88Q128 110 110 102ZM168 92Q200 82 206 104Q190 138 172 132Z" fill="#6cc08b"/>`+ci(268,46,16,'#ffe08a')+ci(54,140,9,'#c9a27a'),
 ar:rc(40,34,170,112,'#fff',4)+tx(125,104,'أ ب ت',38)+pt('M62 124h126','#9aa3cf',3)+`<path d="M286 40L236 118L228 140L248 128L298 50Z" fill="#ffb000"/>`+rc(0,162,320,18,'#c9a27a')});
 const skt=h=>{const d=document.createElement('div');d.innerHTML=h;return sketch(d.firstElementChild).outerHTML};
 const pic=(k,al='',c='')=>(SK[k]=SK[k]||skt(`<svg class="pic" viewBox="0 0 320 180" role="img" aria-label="@@">${A[k]}</svg>`)).replace('@@',al).replace('class="pic"',`class="pic ${c}"`);
