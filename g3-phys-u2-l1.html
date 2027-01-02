@@ -334,12 +334,12 @@ cap(x,y,l=''){this.mk(x,y,12,10).a(`<path d="M${x-15} ${y-5}H${x+15}M${x-15} ${y
 mag(x,y,w=90,h=28,f=0){const a=f?'S':'N',b=f?'N':'S',R='#f3a29a',B='#a9c9ef';return this.a(`<rect x="${x}" y="${y}" width="${w/2}" height="${h}" fill="${f?B:R}" stroke="${gc('k')}" stroke-width="2"/><rect x="${x+w/2}" y="${y}" width="${w/2}" height="${h}" fill="${f?R:B}" stroke="${gc('k')}" stroke-width="2"/>`).tx(x+w/4,y+h/2+6,a,17,'k').tx(x+w*3/4,y+h/2+6,b,17,'k')}
 mgv(x,y,w=28,h=90,f=0){const a=f?'S':'N',b=f?'N':'S',R='#f3a29a',B='#a9c9ef';return this.a(`<rect x="${x}" y="${y}" width="${w}" height="${h/2}" fill="${f?B:R}" stroke="${gc('k')}" stroke-width="2"/><rect x="${x}" y="${y+h/2}" width="${w}" height="${h/2}" fill="${f?R:B}" stroke="${gc('k')}" stroke-width="2"/>`).tx(x+w/2,y+h/4+6,a,17,'k').tx(x+w/2,y+h*3/4+6,b,17,'k')}
 coi(x0,x1,y,n=6,r=26,c='o'){const s=(x1-x0)/n;for(let i=0;i<n;i++){const x=x0+s*(i+.5);this.a(`<path d="M${(x-s/2).toFixed(1)} ${y+r}C${(x-s*.9).toFixed(1)} ${y-r*1.5} ${(x+s*.5).toFixed(1)} ${y-r*1.5} ${(x+s/2).toFixed(1)} ${y+r}" fill="none" stroke="${gc(c)}" stroke-width="3.6"/>`)}return this}
-out(x,y,c='b',r=8){return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="#fffefa" stroke="${gc(c)}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${r*.34}" fill="${gc(c)}"/>`)}
+ou(x,y,c='b',r=8){return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="#fffefa" stroke="${gc(c)}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${r*.34}" fill="${gc(c)}"/>`)}
 inn(x,y,c='b',r=8){const q=r*.6;return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="#fffefa" stroke="${gc(c)}" stroke-width="2"/><path d="M${x-q} ${y-q}L${x+q} ${y+q}M${x+q} ${y-q}L${x-q} ${y+q}" stroke="${gc(c)}" stroke-width="2"/>`)}
 /* جسيمات وموجات وذرات */
 /* خطوط مجال: من (x0,y) الشمالي إلى (x1,y) الجنوبي */
 fld(x0,x1,y,n=3,c='g',k=26){const s=x1>x0?1:-1,m=(x0+x1)/2;for(let i=1;i<=n;i++)for(const u of [-1,1]){const e=i*k*.85,h=i*k*1.15;this.a(`<path d="M${x0} ${y+u*4}C${x0-s*e} ${y+u*h} ${x1+s*e} ${y+u*h} ${x1} ${y+u*4}" fill="none" stroke="${gc(c)}" stroke-width="2"/>`+this.hd([m-s*6,y+u*(h*.75+1)],[m+s*7,y+u*(h*.75+1)],c,10))}return this}
-xs(x0,x1,y0,y1,o=0,st=36,c='g'){for(let x=x0;x<=x1;x+=st)for(let y=y0;y<=y1;y+=st)o?this.out(x,y,c,6):this.inn(x,y,c,6);return this}
+xs(x0,x1,y0,y1,o=0,st=36,c='g'){for(let x=x0;x<=x1;x+=st)for(let y=y0;y<=y1;y+=st)o?this.ou(x,y,c,6):this.inn(x,y,c,6);return this}
 chg(x,y,l='+',c='r',r=10){return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="${gF(c)}" stroke="${gc(c)}" stroke-width="2.2"/>`).tx(x,y+5,l,r*1.5,c)}
 wv(x0,x1,y,A=14,L=24,c='b',w=3,ph=0){let d='';for(let x=x0;x<=x1;x+=1.5)d+=(d?'L':'M')+x.toFixed(1)+' '+(y-A*Math.sin((x-x0)/L*2*Math.PI+ph)).toFixed(1);return this.a(`<path d="${d}" fill="none" stroke="${gc(c)}" stroke-width="${w}"/>`)}
 pho(x,y,L=70,c='o',k=5){let d='';for(let i=0;i<=L-10;i+=1.5){const e=Math.sin(Math.PI*i/(L-10));d+=(d?'L':'M')+(x+i).toFixed(1)+' '+(y-9*e*Math.sin(i/(L-10)*2*Math.PI*k)).toFixed(1)}return this.a(`<path d="${d}" fill="none" stroke="${gc(c)}" stroke-width="2.8"/>`+this.hd([x+L-20,y],[x+L,y],c,12))}
@@ -726,12 +726,12 @@ cap(x,y,l=''){this.mk(x,y,12,10).a(`<path d="M${x-15} ${y-5}H${x+15}M${x-15} ${y
 mag(x,y,w=90,h=28,f=0){const a=f?'S':'N',b=f?'N':'S',R='#f3a29a',B='#a9c9ef';return this.a(`<rect x="${x}" y="${y}" width="${w/2}" height="${h}" fill="${f?B:R}" stroke="${gc('k')}" stroke-width="2"/><rect x="${x+w/2}" y="${y}" width="${w/2}" height="${h}" fill="${f?R:B}" stroke="${gc('k')}" stroke-width="2"/>`).tx(x+w/4,y+h/2+6,a,17,'k').tx(x+w*3/4,y+h/2+6,b,17,'k')}
 mgv(x,y,w=28,h=90,f=0){const a=f?'S':'N',b=f?'N':'S',R='#f3a29a',B='#a9c9ef';return this.a(`<rect x="${x}" y="${y}" width="${w}" height="${h/2}" fill="${f?B:R}" stroke="${gc('k')}" stroke-width="2"/><rect x="${x}" y="${y+h/2}" width="${w}" height="${h/2}" fill="${f?R:B}" stroke="${gc('k')}" stroke-width="2"/>`).tx(x+w/2,y+h/4+6,a,17,'k').tx(x+w/2,y+h*3/4+6,b,17,'k')}
 coi(x0,x1,y,n=6,r=26,c='o'){const s=(x1-x0)/n;for(let i=0;i<n;i++){const x=x0+s*(i+.5);this.a(`<path d="M${(x-s/2).toFixed(1)} ${y+r}C${(x-s*.9).toFixed(1)} ${y-r*1.5} ${(x+s*.5).toFixed(1)} ${y-r*1.5} ${(x+s/2).toFixed(1)} ${y+r}" fill="none" stroke="${gc(c)}" stroke-width="3.6"/>`)}return this}
-out(x,y,c='b',r=8){return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="#fffefa" stroke="${gc(c)}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${r*.34}" fill="${gc(c)}"/>`)}
+ou(x,y,c='b',r=8){return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="#fffefa" stroke="${gc(c)}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="${r*.34}" fill="${gc(c)}"/>`)}
 inn(x,y,c='b',r=8){const q=r*.6;return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="#fffefa" stroke="${gc(c)}" stroke-width="2"/><path d="M${x-q} ${y-q}L${x+q} ${y+q}M${x+q} ${y-q}L${x-q} ${y+q}" stroke="${gc(c)}" stroke-width="2"/>`)}
 /* جسيمات وموجات وذرات */
 /* خطوط مجال: من (x0,y) الشمالي إلى (x1,y) الجنوبي */
 fld(x0,x1,y,n=3,c='g',k=26){const s=x1>x0?1:-1,m=(x0+x1)/2;for(let i=1;i<=n;i++)for(const u of [-1,1]){const e=i*k*.85,h=i*k*1.15;this.a(`<path d="M${x0} ${y+u*4}C${x0-s*e} ${y+u*h} ${x1+s*e} ${y+u*h} ${x1} ${y+u*4}" fill="none" stroke="${gc(c)}" stroke-width="2"/>`+this.hd([m-s*6,y+u*(h*.75+1)],[m+s*7,y+u*(h*.75+1)],c,10))}return this}
-xs(x0,x1,y0,y1,o=0,st=36,c='g'){for(let x=x0;x<=x1;x+=st)for(let y=y0;y<=y1;y+=st)o?this.out(x,y,c,6):this.inn(x,y,c,6);return this}
+xs(x0,x1,y0,y1,o=0,st=36,c='g'){for(let x=x0;x<=x1;x+=st)for(let y=y0;y<=y1;y+=st)o?this.ou(x,y,c,6):this.inn(x,y,c,6);return this}
 chg(x,y,l='+',c='r',r=10){return this.a(`<circle cx="${x}" cy="${y}" r="${r}" fill="${gF(c)}" stroke="${gc(c)}" stroke-width="2.2"/>`).tx(x,y+5,l,r*1.5,c)}
 wv(x0,x1,y,A=14,L=24,c='b',w=3,ph=0){let d='';for(let x=x0;x<=x1;x+=1.5)d+=(d?'L':'M')+x.toFixed(1)+' '+(y-A*Math.sin((x-x0)/L*2*Math.PI+ph)).toFixed(1);return this.a(`<path d="${d}" fill="none" stroke="${gc(c)}" stroke-width="${w}"/>`)}
 pho(x,y,L=70,c='o',k=5){let d='';for(let i=0;i<=L-10;i+=1.5){const e=Math.sin(Math.PI*i/(L-10));d+=(d?'L':'M')+(x+i).toFixed(1)+' '+(y-9*e*Math.sin(i/(L-10)*2*Math.PI*k)).toFixed(1)}return this.a(`<path d="${d}" fill="none" stroke="${gc(c)}" stroke-width="2.8"/>`+this.hd([x+L-20,y],[x+L,y],c,12))}
@@ -1216,5 +1216,7 @@ svg .gm{font-family:"Times New Roman",Times,serif;font-weight:600}svg .gm.i{font
 @media(max-width:700px){.vo9 tr{grid-template-columns:minmax(0,1fr) auto!important}.vo9 .t9{grid-column:1;grid-row:1}.vo9 .ck{grid-column:2!important;grid-row:1}.vo9 .e9{grid-column:1/-1;text-align:right}.vo9 .m1{grid-row:3!important;color:inherit!important;font-weight:400!important}.lw9 tr{grid-template-columns:minmax(0,1fr)!important}.lw9 td{overflow-x:auto;overflow-y:hidden}.lw9 td:nth-child(2)::before{content:"متى؟ ";font-weight:800}.lw9 td:nth-child(3)::before{content:"مثال: ";font-weight:800}}
 .live .phone .m{font-size:1.05em}#qs .s{line-height:2}#qs .s u{text-decoration:none;color:var(--ok)}.mail{direction:rtl}#sheet .an,#sheet label{unicode-bidi:plaintext}
 .un{font-style:normal;white-space:nowrap}
+
+.nuc{display:inline-flex;align-items:center;direction:ltr;margin:0 .08em}.nuc>span:first-child{display:inline-flex;flex-direction:column;align-items:flex-end;line-height:1.02;margin-inline-end:.06em}.nuc small{font-size:.62em;font-style:normal}
 </style>
 </body></html>
